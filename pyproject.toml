@@ -1,0 +1,11 @@
+[project]
+name = "ledger-mcp"
+version = "0.1.0"
+description = "Governed expense-tracking tools for Claude over the Model Context Protocol."
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.6"]
+
+[tool.pytest.ini_options]
+# Put src/ on the import path so tests can `import ledger_mcp` without install.
+pythonpath = ["src"]
+testpaths = ["tests"]

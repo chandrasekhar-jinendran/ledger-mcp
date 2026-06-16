@@ -1,0 +1,5 @@
+# Ledger MCP runtime deps. Core (config/policy/store/tests) is stdlib-only;
+# only the MCP transport needs the SDK.
+mcp>=1.6
+# Dev / test
+pytest>=8.0

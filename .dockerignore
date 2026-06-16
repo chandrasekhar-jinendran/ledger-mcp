@@ -1,0 +1,10 @@
+# Keep the build context (and image) small and reproducible.
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+.env
+.git/
+tests/
+*.md
